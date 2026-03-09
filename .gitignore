@@ -50,3 +50,16 @@ docs/dev
 .specify/extensions/.cache/
 .specify/extensions/.backup/
 .specify/extensions/*/local-config.yml
+
+#Agents
+.claude/
+.gemini/
+.cursor/
+.qwen/
+.opencode/
+.codex/
+.windsurf/
+.kilocode/
+.augment/
+.roo/
+.amazonq/
