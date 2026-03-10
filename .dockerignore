@@ -1,0 +1,44 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+frontend/node_modules/
+mobile/node_modules/
+frontend/dist/
+mobile/dist/
+
+# Env & secrets
+.env*
+*.env
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Test & coverage
+coverage/
+.pytest_cache/
+htmlcov/
+
+# Spec artifacts (not needed in container)
+specs/
+.specify/
+docs/
+media/

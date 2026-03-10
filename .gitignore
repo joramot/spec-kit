@@ -51,6 +51,19 @@ docs/dev
 .specify/extensions/.backup/
 .specify/extensions/*/local-config.yml
 
+# Node.js / TypeScript (frontend/ and mobile/)
+node_modules/
+frontend/dist/
+frontend/build/
+mobile/dist/
+mobile/build/
+.npm/
+*.tsbuildinfo
+.env.production
+
+# Docker
+docker-compose.override.yml
+
 #Agents
 .claude/
 .gemini/
